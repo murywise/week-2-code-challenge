@@ -1,0 +1,46 @@
+{
+  "characters": [
+    {
+      "id": "1",
+      "name": "Mr. Cute",
+      "image": "https://thumbs.gfycat.com/EquatorialIckyCat-max-1mb.gif",
+      "votes": 1
+    },
+    {
+      "id": "2",
+      "name": "Mx. Monkey",
+      "image": "https://thumbs.gfycat.com/FatalInnocentAmericanshorthair-max-1mb.gif",
+      "votes": 1
+    },
+    {
+      "id": "3",
+      "name": "Ms. Zebra",
+      "image": "https://media2.giphy.com/media/20G9uNqE3K4dRjCppA/source.gif",
+      "votes": 1
+    },
+    {
+      "id": "4",
+      "name": "Dr. Lion",
+      "image": "http://bestanimations.com/Animals/Mammals/Cats/Lions/animated-lion-gif-11.gif",
+      "votes": 2
+    },
+    {
+      "id": "5",
+      "name": "Mme. Panda",
+      "image": "https://media.giphy.com/media/ALalVMOVR8Qw/giphy.gif",
+      "votes": 1
+    },
+    {
+      "id": "c372",
+      "name": "cow",
+      "image": "https://i.pinimg.com/originals/d5/c2/a1/d5c2a129d89cd71db8224257868a1b3c.gif",
+      "votes": 3
+    },
+    {
+      "id": "e03e",
+      "name": "cheetar",
+      "image": "https://media.tenor.com/jfgniU1DimwAAAAM/hey-cheetah.gif",
+      "votes": 3
+    }
+  ]
+}

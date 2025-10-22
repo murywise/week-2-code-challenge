@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flatacuties - Vote for the Cutest Animal!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Flatacuties</h1>
+        <p>Vote for the cutest animal!</p>
+    </header>
+
+    <div class="container">
+        <aside class="character-list">
+            <h2>Characters</h2>
+            <ul id="character-list">
+                <!-- Character names will be added here by JavaScript -->
+            </ul>
+        </aside>
+
+        <main class="character-details">
+            <div id="character-display">
+                <div class="image-container">
+                    <img id="character-image" src="" alt="Selected character" style="display: none;">
+                </div>
+                <h2 id="character-name">Select a character to begin</h2>
+                <div class="votes-container">
+                    <p>Votes: <span id="vote-count">0</span></p>
+                    <button id="vote-btn">Vote 👍</button>
+                    <button id="reset-votes">Reset Votes</button>
+                </div>
+            </div>
+
+            <div class="add-character">
+                <h3>Add New Character</h3>
+                <form id="add-character-form">
+                    <input type="text" id="character-name-input" placeholder="Character Name" required>
+                    <input type="url" id="character-image-input" placeholder="Image URL" required>
+                    <button type="submit">Add Character</button>
+                </form>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
